@@ -1,0 +1,46 @@
+/* =========================================================
+   Responsive overrides — mobile first breakpoints layered on
+   top of the desktop-default rules in style.css
+   ========================================================= */
+
+@media (max-width: 980px){
+  .grid-3{ grid-template-columns:repeat(2,1fr); }
+  .grid-4{ grid-template-columns:repeat(2,1fr); }
+  .gallery-grid{ grid-template-columns:repeat(2,1fr); }
+  .about-grid{ grid-template-columns:1fr; }
+  .contact-grid{ grid-template-columns:1fr; }
+  .hero .container{ grid-template-columns:1fr; text-align:center; }
+  .hero-portrait{ order:-1; }
+  .hero p.lede{ margin-inline:auto; }
+  .hero-actions{ justify-content:center; }
+  .hero-stats{ justify-content:center; text-align:center; }
+}
+
+@media (max-width: 760px){
+  :root{ --nav-h:64px; }
+  .nav-links{
+    position:fixed; top:var(--nav-h); left:0; right:0;
+    background:var(--off-white);
+    flex-direction:column; gap:0;
+    max-height:0; overflow:hidden;
+    border-bottom:1px solid var(--thread-line);
+    transition:max-height .3s ease;
+  }
+  .nav-links.open{ max-height:400px; }
+  .nav-links a{ padding:1rem 1.5rem; width:100%; border-bottom:1px solid var(--thread-line); }
+  .nav-toggle{ display:flex; }
+
+  .grid-2, .grid-3, .grid-4{ grid-template-columns:1fr; }
+  .gallery-grid{ grid-template-columns:1fr; }
+  .module-row{ grid-template-columns:44px 1fr; }
+  .module-row .tag{ grid-column:2; justify-self:start; margin-top:.4rem; }
+  .site-footer .container{ flex-direction:column; text-align:center; }
+  .footer-links{ justify-content:center; }
+  .project-meta{ gap:1.2rem; }
+}
+
+@media (max-width: 480px){
+  .hero h1{ font-size:2rem; }
+  .hero-stats{ flex-wrap:wrap; gap:1.2rem 2rem; }
+  section{ padding:2.6rem 0; }
+}

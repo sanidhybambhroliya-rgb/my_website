@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanidhy— CCC Certified Web Developer Portfolio</title>
+<meta name="description" content="Sanidhy's CCC certification portfolio — HTML, CSS, JavaScript, Python, and office productivity practicals from Surat, Gujarat.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animation.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="seal">CCC</span> Sanidhy
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="pages/about.html">About</a></li>
+      <li><a href="pages/modules.html">Modules</a></li>
+      <li><a href="pages/practical.html">Practicals</a></li>
+      <li><a href="pages/gallery.html">Gallery</a></li>
+      <li><a href="pages/certificates.html">Certificates</a></li>
+      <li><a href="pages/contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<header class="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="container">
+    <div class="hero-copy">
+      <div class="hero-kicker">Course on Computer Concepts — Certified</div>
+      <h1>Hi, I'm <span>Sanidhy</span></h1>
+      <div class="hero-role">
+        <span id="typing-target" data-phrases='["Frontend Web Developer","CCC Certified Learner","Browser Game Builder","Based in Surat, Gujarat"]'></span>
+      </div>
+      <p class="lede">I build static, framework-free websites and small browser games — practising everything I've learned through my CCC coursework, one project at a time.</p>
+      <div class="hero-actions">
+        <a href="pages/practical.html" class="btn btn-accent">View Practicals</a>
+        <a href="pages/contact.html" class="btn btn-outline" style="border-color:var(--off-white);color:var(--off-white);">Get in Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>8+</b><span>Projects Built</span></div>
+        <div class="stat"><b>7</b><span>CCC Modules</span></div>
+        <div class="stat"><b>100%</b><span>Framework-Free</span></div>
+      </div>
+    </div>
+    <div class="hero-portrait">
+      <div class="frame">
+        <img src="assets/images/profile.png" alt="Portrait of Sanidhy">
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>SCROLL</span><span class="line"></span></div>
+</header>
+
+<section id="about-preview">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Who I Am</div>
+      <h2>A learner who builds while learning</h2>
+      <p>I'm currently building my practical skills around the CCC syllabus — spreadsheets, documents, presentations, and the internet — alongside teaching myself web development on the side.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card reveal">
+        <div class="icon-wrap"><img src="assets/icons/html.svg" alt=""></div>
+        <h3>Structured Markup</h3>
+        <p>Semantic HTML pages built page-by-page, without templates or generators.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon-wrap"><img src="assets/icons/css.svg" alt=""></div>
+        <h3>Hand-Written CSS</h3>
+        <p>Layouts, responsive breakpoints, and small animations written from scratch.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon-wrap"><img src="assets/icons/js.svg" alt=""></div>
+        <h3>Vanilla JavaScript</h3>
+        <p>Interactivity — carts, forms, games — with no frameworks or build tools.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--cream);">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Skill Loom</div>
+      <h2>Where the threads are strongest</h2>
+      <p>Each bar is woven — indigo and saffron threads crossing — to show how far along each skill is today.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill reveal">
+        <div class="skill-top"><span>HTML &amp; CSS</span><span class="pct">85%</span></div>
+        <div class="loom" data-percent="85"><div class="weft"></div></div>
+      </div>
+      <div class="skill reveal">
+        <div class="skill-top"><span>JavaScript</span><span class="pct">70%</span></div>
+        <div class="loom" data-percent="70"><div class="weft"></div></div>
+      </div>
+      <div class="skill reveal">
+        <div class="skill-top"><span>MS Excel</span><span class="pct">80%</span></div>
+        <div class="loom" data-percent="80"><div class="weft"></div></div>
+      </div>
+      <div class="skill reveal">
+        <div class="skill-top"><span>MS Word</span><span class="pct">88%</span></div>
+        <div class="loom" data-percent="88"><div class="weft"></div></div>
+      </div>
+      <div class="skill reveal">
+        <div class="skill-top"><span>Python Basics</span><span class="pct">55%</span></div>
+        <div class="loom" data-percent="55"><div class="weft"></div></div>
+      </div>
+      <div class="skill reveal">
+        <div class="skill-top"><span>Internet &amp; Email</span><span class="pct">90%</span></div>
+        <div class="loom" data-percent="90"><div class="weft"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Featured Build</div>
+      <h2>NEAURA — multi-page e-commerce practice</h2>
+      <p>A white/black storefront concept with blue accents, built with a modular JS structure across cart, search, and cursor interactions.</p>
+    </div>
+    <div class="card reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;">
+      <img src="assets/images/computer.png" alt="NEAURA project illustration" style="max-width:220px;margin:0 auto;">
+      <div>
+        <div class="stack-pills">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Vanilla JS</span><span class="tag">LocalStorage</span>
+        </div>
+        <p>Product listing, cart, and search flows — all wired without a single framework.</p>
+        <a href="pages/project.html" class="btn btn-primary">See Project Detail</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--indigo);color:var(--off-white);text-align:center;">
+  <div class="container reveal">
+    <div class="eyebrow" style="color:var(--saffron-soft);">Let's Connect</div>
+    <h2 style="color:var(--off-white);">Have a project or question?</h2>
+    <p style="color:rgba(250,247,240,0.8);max-width:50ch;margin:0 auto 1.6rem;">I'm always open to feedback on my practicals or ideas to collaborate on.</p>
+    <a href="pages/contact.html" class="btn btn-accent">Send a Message</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <div class="brand" style="color:var(--off-white);margin-bottom:.6rem;">
+        <span class="seal">CCC</span> Sanidhy
+      </div>
+      <p style="max-width:32ch;">CCC certified — building static websites and browser games from Surat, Gujarat.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="pages/about.html">About</a></li>
+      <li><a href="pages/modules.html">Modules</a></li>
+      <li><a href="pages/gallery.html">Gallery</a></li>
+      <li><a href="pages/certificates.html">Certificates</a></li>
+      <li><a href="pages/contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <div class="footer-bottom">© 2026 Sanidhy. Built by hand with HTML, CSS &amp; JavaScript.</div>
+</footer>
+
+<script src="js/typing.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

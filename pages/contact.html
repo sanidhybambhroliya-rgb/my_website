@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Harnish</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/animation.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="container">
+    <a href="../index.html" class="brand"><span class="seal">CCC</span> Harnish</a>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="modules.html">Modules</a></li>
+      <li><a href="practical.html">Practicals</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="certificates.html">Certificates</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <div class="breadcrumb">HOME / CONTACT</div>
+    <h1>Get in Touch</h1>
+    <p style="color:rgba(250,247,240,0.8);max-width:56ch;">Questions about a project, or just want to say hi? Send a message below.</p>
+  </div>
+</header>
+
+<section>
+  <div class="container contact-grid">
+    <div class="reveal">
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Priya Patel">
+          <div class="form-error">Please enter your name.</div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+          <div class="form-error">Please enter a valid email address.</div>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me a little about what you'd like to discuss..."></textarea>
+          <div class="form-error">Message should be at least 8 characters.</div>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <div class="form-status" id="form-status"></div>
+      </form>
+    </div>
+
+    <div class="contact-info reveal">
+      <div class="info-row">
+        <div class="ico">@</div>
+        <div>
+          <h4>Email</h4>
+          <p>harnish@example.com</p>
+        </div>
+      </div>
+      <div class="info-row">
+        <div class="ico">📍</div>
+        <div>
+          <h4>Location</h4>
+          <p>Surat, Gujarat, India</p>
+        </div>
+      </div>
+      <div class="info-row">
+        <div class="ico">GH</div>
+        <div>
+          <h4>GitHub</h4>
+          <p>github.com/harnish</p>
+        </div>
+      </div>
+      <div class="card" style="margin-top:1.6rem;background:var(--cream);">
+        <p style="margin:0;font-size:.88rem;color:#5A5445;">
+          <strong>Note:</strong> update the email, location and GitHub details above with your own —
+          they're placeholders for now.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <div class="brand" style="color:var(--off-white);margin-bottom:.6rem;"><span class="seal">CCC</span> Harnish</div>
+      <p style="max-width:32ch;">CCC certified — building static websites and browser games from Surat, Gujarat.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="modules.html">Modules</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="certificates.html">Certificates</a></li>
+    </ul>
+  </div>
+  <div class="footer-bottom">© 2026 Harnish. Built by hand with HTML, CSS &amp; JavaScript.</div>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>
